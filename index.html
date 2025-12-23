@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for orange theme */
+        .bg-orange-custom { background-color: #ff6b35; }
+        .text-orange-custom { color: #ff6b35; }
+        .border-orange-custom { border-color: #ff6b35; }
+        .hover\:bg-orange-custom:hover { background-color: #ff6b35; }
+        .hover\:text-orange-custom:hover { color: #ff6b35; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-orange-custom">MyPortfolio</div>
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#home" class="hover:text-orange-custom transition">Home</a></li>
+                <li><a href="#about" class="hover:text-orange-custom transition">About</a></li>
+                <li><a href="#services" class="hover:text-orange-custom transition">Services</a></li>
+                <li><a href="#features" class="hover:text-orange-custom transition">Features</a></li>
+                <li><a href="#project" class="hover:text-orange-custom transition">Project</a></li>
+                <li><a href="#team" class="hover:text-orange-custom transition">Team</a></li>
+                <li><a href="#pricing" class="hover:text-orange-custom transition">Pricing</a></li>
+                <li><a href="#testimonials" class="hover:text-orange-custom transition">Testimonials</a></li>
+                <li><a href="#faq" class="hover:text-orange-custom transition">FAQ</a></li>
+                <li><a href="#blog" class="hover:text-orange-custom transition">Blog</a></li>
+                <li><a href="#contact" class="hover:text-orange-custom transition">Contact</a></li>
+            </ul>
+            <button class="md:hidden text-orange-custom" onclick="toggleMenu()">☰</button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+            <ul class="px-6 py-4 space-y-2">
+                <li><a href="#home" class="block hover:text-orange-custom">Home</a></li>
+                <li><a href="#about" class="block hover:text-orange-custom">About</a></li>
+                <li><a href="#services" class="block hover:text-orange-custom">Services</a></li>
+                <li><a href="#features" class="block hover:text-orange-custom">Features</a></li>
+                <li><a href="#project" class="block hover:text-orange-custom">Project</a></li>
+                <li><a href="#team" class="block hover:text-orange-custom">Team</a></li>
+                <li><a href="#pricing" class="block hover:text-orange-custom">Pricing</a></li>
+                <li><a href="#testimonials" class="block hover:text-orange-custom">Testimonials</a></li>
+                <li><a href="#faq" class="block hover:text-orange-custom">FAQ</a></li>
+                <li><a href="#blog" class="block hover:text-orange-custom">Blog</a></li>
+                <li><a href="#contact" class="block hover:text-orange-custom">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="bg-gradient-to-r from-orange-400 to-orange-600 text-white py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-5xl font-bold mb-4">Welcome to My Portfolio</h1>
+                <p class="text-xl mb-8">Showcasing creativity, innovation, and professional excellence.</p>
+                <a href="#about" class="bg-white text-orange-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition">Get Started</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="About Me" class="rounded-lg shadow-lg">
+                    </div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <h2 class="text-3xl font-bold mb-4 text-orange-custom">About Me</h2>
+                        <p class="text-gray-600 mb-4">I am a passionate designer and developer with years of experience in creating stunning digital experiences. My goal is to bring your ideas to life with creativity and precision.</p>
+                        <p class="text-gray-600">Specializing in web development, UI/UX design, and innovative solutions, I strive to deliver high-quality results that exceed expectations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold mb-12 text-orange-custom">Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold mb-4">Web Development</h3>
+                        <p class="text-gray-600">Building responsive and dynamic websites using modern technologies.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold mb-4">UI/UX Design</h3>
+                        <p class="text-gray-600">Creating intuitive and visually appealing user interfaces.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold mb-4">Consulting</h3>
+                        <p class="text-gray-600">Providing expert advice on digital strategies and solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold mb-12 text-center text-orange-custom">Features</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="flex items-center">
+                        <div class="bg-orange-100 p-4 rounded-full mr-4">
+                            <svg class="w-8 h-8 text-orange-custom" fill="currentColor" viewBox="0 0 20 20"><path d="M10 12a2 2 0 100-4 2 2 0 000 4z"/><path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold">Responsive Design</h3>
+                            <p class="text-gray-600">Optimized for all devices and screen sizes.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="bg-orange-100 p-4 rounded-full mr-4">
+                            <svg class="w-8 h-8 text-orange-custom" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z" clip-rule="evenodd"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold">Fast Performance</h3>
+                            <p class="text-gray-600">Lightning-fast loading times for better user experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Section -->
+        <section id="project" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold mb-12 text-orange-custom">Projects</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Project 1" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">E-Commerce Site</h3>
+                            <p class="text-gray-600">A fully functional online store with payment integration.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Project 2" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Mobile App</h3>
+                            <p class="text-gray-600">Cross-platform mobile application for productivity.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Project 3" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Portfolio Website</h3>
+                            <p class="text-gray-600">Personal portfolio showcasing creative work.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold mb-12 text-orange-custom">Our Team</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-gray-100 p-6 rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Team Member 1" class="w-24 h-24 rounded-full mx-auto mb-4">
+                        <h3 class="text-xl font-semibold">John Doe</h3>
+                        <p class="text-gray-600">Lead Developer</p>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Team Member 2" class="w-24 h-24 rounded-full mx-auto mb-4">
+                        <h3 class="text-xl font-semibold">Jane Smith</h3>
+                        <p class="text-gray-600">UI/UX Designer</p>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Team Member 3" class="w-24 h-24 rounded-full mx-auto mb-4">
+                        <h3 class="text-xl font-semibold">Mike Johnson</h3>
+                        <p class="text-gray-600">Project Manager</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold mb-12 text-orange-custom">Pricing Plans</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-semibold mb-4">Basic</h3>
+                        <p class="text-4xl font-bold text-orange-custom mb-4">$99</p>
+                        <ul class="text-gray-600 mb-6">
+                            <li>5 Pages</li>
+                            <li>Responsive Design</li>
+                            <li>Basic SEO</li>
+                        </ul>
+                        <button class="bg-orange-custom text-white px-6 py-2 rounded-full hover:bg-orange-700 transition">Choose Plan</button>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md border-2 border-orange-custom">
+                        <h3 class="text-2xl font-semibold mb-4">Pro</h3>
+                        <p class="text-4xl font-bold text-orange-custom mb-4">$199</p>
+                        <ul class="text-gray-600 mb-6">
+                            <li>10 Pages</li>
+                            <li>Advanced Features</li>
+                            <li>Full SEO</li>
+                        </ul>
+                        <button class="bg-orange-custom text-white px-6 py-2 rounded-full hover:bg-orange-700 transition">Choose Plan</button>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-semibold mb-4">Enterprise</h3>
+                        <p class="text-4xl font-bold text-orange-custom mb-4">$399</p>
+                        <ul class="text-gray-600 mb-6">
+                            <li>Unlimited Pages</li>
+                            <li>Custom Solutions</li>
+                            <li>24/7 Support</li>
+                        </ul>
+                        <button class="bg-orange-custom text-white px-6 py-2 rounded-full hover:bg-orange-700 transition">Choose Plan</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold mb-12 text-orange-custom">Testimonials</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-gray-100 p-6 rounded-lg">
+                        <p class="text-gray-600 mb-4">"Amazing work! The website exceeded our expectations."</p>
+                        <p class="font-semibold">- Client A</p>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-lg">
+                        <p class="text-gray-600 mb-4">"Professional and timely delivery. Highly recommended."</p>
+                        <p class="font-semibold">- Client B</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold mb-12 text-center text-orange-custom">FAQ</h2>
+                <div class="space-y-4">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold mb-2">What services do you offer?</h3>
+                        <p class="text-gray-600">We offer web development, UI/UX design, and consulting services.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold mb-2">How long does a project take?</h3>
+                        <p class="text-gray-600">Project timelines vary, but typically range from 2-8 weeks depending on complexity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="py-20 bg-white">
+            <div class="
